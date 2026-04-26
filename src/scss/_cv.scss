@@ -1,0 +1,86 @@
+@use "variables";
+
+.cv-panel {
+  background: linear-gradient(135deg,
+      variables.$panel-gradient-start 0%,
+      variables.$panel-gradient-end 65%,
+      variables.$panel-gradient-final 100%);
+
+  color: #f8fafc;
+  padding-top: 4.5rem;
+  padding-bottom: 3.5rem;
+}
+
+.cv-panel-avatar {
+  width: 9rem;
+  height: 9rem;
+  object-fit: cover;
+  border: 3px solid rgba(255, 255, 255, 0.35);
+  box-shadow: 0 0.5rem 1.5rem rgba(0, 0, 0, 0.25);
+}
+
+.cv-section {
+  padding-top: map-get(variables.$section-padding, 'top');
+  padding-bottom: map-get(variables.$section-padding, 'bottom');
+}
+
+.cv-section-technical-skills {
+  background-color: rgba(15, 118, 110, 0.06);
+}
+
+.cv-section-title {
+  font-weight: 600;
+  letter-spacing: -0.05em;
+  margin-bottom: 1.75rem;
+  padding-bottom: 0.5rem;
+  // border-bottom: 3px solid var(--bs-primary);
+  display: inline-block;
+}
+
+.cv-card {
+  transition:
+    transform 0.5s ease,
+    box-shadow 0.5s ease;
+  height: 100%;
+}
+
+.cv-card:hover {
+  transform: translateY(variables.$card-hover-lift);
+  box-shadow: 0 0.75rem 2rem rgba(15, 23, 42, 0.12) !important;
+}
+
+// .cv-timeline-dot {
+//   width: 0.65rem;
+//   height: 0.65rem;
+//   border-radius: 50%;
+//   background: var(--bs-primary);
+//   margin-top: 0.45rem;
+//   flex-shrink: 0;
+// }
+
+%btn {
+  background: #444;
+  color: #f8fafc;
+}
+
+.btn-primary {
+  @extend %btn;
+  background: nth(variables.$mybtnArray, 1);
+  color: #f8fafc;
+}
+
+.btn-secondary {
+  @extend %btn;
+  background: nth(variables.$mybtnArray, 2);
+  color: #f8fafc;
+}
+
+.cv-footer {
+  background: #0f172a;
+  color: #cbd5e1;
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  z-index: 1030;
+}

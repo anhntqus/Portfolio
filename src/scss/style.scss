@@ -1,0 +1,21 @@
+// $primary: #0c4a6e;
+// $secondary: #0f766e;
+
+$primary: #050519;
+$secondary: #557a9a;
+
+
+$body-bg: #f1f5f9;
+$body-color: #1e293b;
+$headings-font-weight: 600;
+$font-family-base: system-ui,
+  -apple-system,
+  "Segoe UI",
+  Roboto,
+  "Helvetica Neue",
+  Arial,
+  sans-serif;
+
+@import "bootstrap/scss/bootstrap";
+@import "base";
+@import "cv";

@@ -1,0 +1,40 @@
+// $panel-gradient-start: #0c4a6e;
+// $panel-gradient-end: #134e4a;
+// $panel-gradient-final: #0f172a;
+
+// $panel-gradient-start: #0c4a6e;
+// $panel-gradient-end: #f5f5f7;
+// $panel-gradient-final: #b7b7ba;
+
+$section-padding-y: 4rem;
+$card-hover-lift: -0.50rem;
+// $mybtnArray: (
+//     #3ab5e9,
+//     orange
+// );
+
+$mybtnArray: (
+    #0071e3,
+    // Apple Blue
+    #86868b // Apple Secondary Gray
+);
+
+@use "sass:map";
+$section-padding: (
+    'top': 4rem,
+    'bottom': 3.5rem,
+);
+
+
+
+// Apple color palette
+$apple-dark: #1d1d1f;
+$apple-gray: #434345;
+
+@function apple-gradient($base-color) {
+    @return linear-gradient(135deg, $base-color 0%, darken($base-color, 10%) 100%);
+}
+
+$panel-gradient-start: $apple-dark;
+$panel-gradient-end: #001d3d;
+$panel-gradient-final: #0f172a;
