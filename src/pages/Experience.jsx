@@ -12,7 +12,7 @@ const experiences = [
         title: 'Associate in Transportation Operations Management',
         location: 'Carlisle, PA, U.S.',
         years: '2022 - Present',
-        period: 'August 2020 - Present',
+        period: 'November 2020 - Present',
         highlights: [
             'Coordinated and managed high-volume yard and dock operations, demonstrating strong organizational skills and the ability to thrive under pressure.',
             'Ensured efficient trailer movements and on-time workflow completion, contributing to improved logistical productivity.',

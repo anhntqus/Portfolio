@@ -7,7 +7,7 @@ import Project from './pages/Project.jsx'
 const Anh_Avatar_SRC = 'https://anhntqus.github.io/MyCV/ntqanh.jpg'
 
 const skills = {
-  'Front end': ['ReactJS', 'JavaScript', 'Material UI'],
+  'Languages & Frameworks': ['C#.NET', 'Java', 'Python', 'ReactJS', 'JavaScript', 'Material UI'],
   'Back end & APIs': ['ASP.NET Core Web API', 'ASP.NET API', '.NET 8'],
   'Data': ['SQL Server', 'SQLite', 'Oracle'],
   'Tools & platforms': [
@@ -17,15 +17,20 @@ const skills = {
     'Git',
     'Microsoft Visual SourceSafe',
     'Android Studio',
+    'Azure SQL Database',
+    'Azure App Service',
+    'SAP Crystal Reports ',
   ],
 }
 
 const education = [
   {
-    degree: 'Bachelor of Applied Science - Computer Science',
+    school: 'Industrial University of Ho Chi Minh City',
+    degree: "Bachelor's Degree in Computer Science",
     detail: 'Academic focus on software engineering fundamentals and applied development.',
   },
   {
+    school: "Central Pennsylvania's Community College",
     degree: 'Associate Degree in Web Development & Design',
     detail: 'Coursework spanning modern web stacks, interface design, and full-stack project work.',
   },
@@ -52,7 +57,7 @@ function HomePage() {
               </p>
               <h1 className="display-5 fw-bold mb-2">Anh Nguyen</h1>
               <p className="lead text-white-75 mb-3">
-                Full stack developer - React, .NET, and SQL - shipping web apps and enterprise integrations.
+                Full-stack Developer | React, .NET & SQL - Delivering scalable Web and Windows applications for enterprise environments.
               </p>
               <div className="d-flex flex-wrap gap-2">
                 <a className="btn btn-primary btn-sm" target="_blank" href="https://www.linkedin.com/in/anh-ntq/">
@@ -81,7 +86,7 @@ function HomePage() {
             <div className="row justify-content-center">
               <div className="col-lg-9">
                 <p className="lead text-secondary mb-0">
-                  Full-stack Developer with a 10-year track record in enterprise software development and a proven ability to deliver end-to-end production systems. I specialize in the full development lifecycle, from crafting responsive React + MUI front ends to engineering robust ASP.NET Core APIs and SQL Server databases.
+                  Enterprise Software Developer with a decade of expertise in .NET and SQL Server. I am leveraging a deep background in Windows-based systems to build robust, scalable web applications using React and ASP.NET Core.
                 </p>
               </div>
             </div>
@@ -125,6 +130,7 @@ function HomePage() {
                       <div className="d-flex gap-3">
                         <span className="cv-timeline-dot" aria-hidden />
                         <div>
+                          <p className="text-primary text-uppercase small fw-semibold mb-1">{ed.school}</p>
                           <h3 className="h5">{ed.degree}</h3>
                           <p className="text-secondary mb-0">{ed.detail}</p>
                         </div>

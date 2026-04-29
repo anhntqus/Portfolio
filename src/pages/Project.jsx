@@ -8,16 +8,28 @@ const socialLinks = [
 
 const projects = [
     {
-        name: 'IWLink - Intelligent Work Link',
-        category: 'Web App',
-        status: 'In Development',
-        demoUrl: 'https://anhntqus.github.io/IWLink/',
+        name: 'MGA - Enterprise Solutions',
+        category: 'Desktop',
+        status: 'Completed',
         highlights: [
-            'Developing a modular, enterprise-grade HR, Timekeeping, and Payroll management system to showcase modern full-stack capabilities.',
-            'Designed a scalable architecture using ReactJS and Material UI for the frontend, with ASP.NET Core Web API and SQL Server for the backend.',
-            'Employs Stored Procedures for high-performance database operations and efficient system processing.',
+            'It is a privilege to see the system architecture I designed from the ground up evolve into a trusted foundation for major global enterprises like Toyota, Kubota and Shiseido.',
+            'Flagship achievement: developed and launched MGA, which became one of three main software products sold by Mankichi Software Vietnam.',
+            'Successfully deployed across multiple international markets, including Vietnam, Thailand, and Myanmar.',
+            'Secured adoption by major Japanese corporations including Toyota, Kumon, Rohto, Shiseido, and Kubota.',
         ],
-        technologies: ['ReactJS', 'Material UI', 'ASP.NET Core Web API', '.NET 8', 'SQL Server'],
+        technologies: ['C#.NET', 'Infragistics', 'Crystal Report', 'SQL Server'],
+    },
+    {
+        name: 'eBiz - Accounting & Finance System',
+        category: 'Desktop',
+        status: 'Completed',
+        highlights: [
+            'Collaborated directly with HQSoft leadership and FPT Software to deliver a high-precision accounting and customer debt management solution.',
+            'Engineered core financial modules for NYK Line Vietnam, ensuring seamless handling of complex logistics-based payment workflows.',
+            'Integrated advanced UI frameworks and reporting engines to provide robust, enterprise-grade financial documentation.',
+            'Successfully contributed to a strategic partnership project, meeting the rigorous operational standards of a global shipping leader.',
+        ],
+        technologies: ['C#.NET', 'Infragistics', 'Crystal Report', 'SQL Server'],
     },
     {
         name: 'EIMS - Employee Information Management System',
@@ -30,17 +42,20 @@ const projects = [
         ],
         technologies: ['ReactJS', 'Material UI', 'ASP.NET Core Web API', 'SQL Server', 'Microsoft Azure Services', 'Azure SQL Database'],
     },
+
     {
-        name: 'MGA - Management Application',
-        category: 'Desktop',
-        status: 'Completed',
+        name: 'IWLink - Intelligent Work Link',
+        category: 'Web App',
+        status: 'In Development',
+        demoUrl: 'https://anhntqus.github.io/IWLink/',
         highlights: [
-            'Flagship achievement: developed and launched MGA, which became one of three main software products sold by Mankichi Software Vietnam.',
-            'Successfully deployed across multiple international markets, including Vietnam, Thailand, and Myanmar.',
-            'Secured adoption by major Japanese corporations including Toyota, Kumon, Rohto, Shiseido, and Kubota.',
+            'Developing a modular, enterprise-grade HR, Timekeeping, and Payroll management system to showcase modern full-stack capabilities.',
+            'Designed a scalable architecture using ReactJS and Material UI for the frontend, with ASP.NET Core Web API and SQL Server for the backend.',
+            'Employs Stored Procedures for high-performance database operations and efficient system processing.',
         ],
-        technologies: ['C#.NET', 'Infragistics', 'Crystal Report', 'SQL Server'],
+        technologies: ['ReactJS', 'Material UI', 'ASP.NET Core Web API', '.NET 8', 'SQL Server'],
     },
+
     {
         name: 'Enterprise Systems Integration & Mobile (ESIM)',
         category: 'Mobile',
