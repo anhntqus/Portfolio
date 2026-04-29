@@ -3,16 +3,16 @@ const Anh_Avatar_SRC = 'https://anhntqus.github.io/MyCV/ntqanh.jpg'
 const contactMethods = [
     {
         title: 'Email',
-        value: 'anhntq.us@gmail.com',
-        href: 'mailto: anhntq.us@gmail.com',
+        value: 'contact@anhntq.com',
+        href: 'mailto: contact@anhntq.com',
         symbol: 'EM',
     },
-    {
-        title: 'Phone',
-        value: '+1 (512) 952-0894',
-        href: 'tel:+15129520894',
-        symbol: 'PH',
-    },
+    // {
+    //     title: 'Phone',
+    //     value: '+1 (512) 952-0894',
+    //     href: 'tel:+15129520894',
+    //     symbol: 'PH',
+    // },
     {
         title: 'Location',
         value: 'Harrisburg, PA, USA',
@@ -48,7 +48,7 @@ function Contact() {
                             </p>
                             <h1 className="display-5 fw-bold mb-2">Anh Nguyen</h1>
                             <p className="lead text-white-75 mb-3">
-                                Full stack developer - React, .NET, and SQL - shipping web apps and enterprise integrations.
+                                Full-stack Developer | React, .NET & SQL - Delivering scalable Web and Windows applications for enterprise environments.
                             </p>
 
                             <div className="d-flex flex-wrap gap-2">

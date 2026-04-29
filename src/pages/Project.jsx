@@ -133,7 +133,7 @@ function Project() {
                             </p>
                             <h1 className="display-5 fw-bold mb-2">Anh Nguyen</h1>
                             <p className="lead text-white-75 mb-3">
-                                Full stack developer - React, .NET, and SQL - shipping web apps and enterprise integrations.
+                                Full-stack Developer | React, .NET & SQL - Delivering scalable Web and Windows applications for enterprise environments.
                             </p>
 
                             <div className="d-flex flex-wrap gap-2">
