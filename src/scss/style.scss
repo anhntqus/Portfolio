@@ -19,3 +19,53 @@ $font-family-base: system-ui,
 @import "bootstrap/scss/bootstrap";
 @import "base";
 @import "cv";
+
+
+/* 1. Narrow screens */
+@media (max-width: 575.98px) {
+  body {
+    font-size: 1rem;
+  }
+
+  .hero {
+    min-height: auto;
+    padding-top: 2rem !important;
+    padding-bottom: 2rem !important;
+  }
+
+  .hero-img-wrap {
+    max-height: 220px;
+  }
+
+  .hero-img-wrap img {
+    max-height: 220px;
+    object-position: center 30%;
+  }
+}
+
+/* 2. Tablet */
+@media (min-width: 768px) and (max-width: 991.98px) {
+  .readable-md {
+    max-width: 38rem;
+  }
+
+  section.py-5 {
+    padding-top: 3rem !important;
+    padding-bottom: 3rem !important;
+  }
+}
+
+/* 3. Large */
+@media (min-width: 1200px) {
+  body {
+    font-size: 1.125rem;
+  }
+
+  .hero {
+    min-height: 48vh;
+  }
+
+  .display-5 {
+    font-size: 2.75rem;
+  }
+}
