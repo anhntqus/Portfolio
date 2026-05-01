@@ -61,14 +61,17 @@ function HomePage() {
               </p>
               <div className="d-flex flex-wrap gap-2">
                 <a className="btn btn-primary btn-sm" target="_blank" href="https://www.linkedin.com/in/anh-ntq/">
+                  <i className="bi bi-linkedin me-2" aria-hidden="true" />
                   LinkedIn
                 </a>
                 <a
                   className="btn btn-secondary btn-sm" target="_blank" href="https://github.com/anhntqus">
+                  <i className="bi bi-github me-2" aria-hidden="true" />
                   GitHub
                 </a>
                 <a
                   className="btn btn-success btn-sm" target="_blank" href="https://meritpages.com/anhntq">
+                  <i className="bi bi-mortarboard-fill me-2" aria-hidden="true" />
                   Meritpages
                 </a>
               </div>

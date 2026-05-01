@@ -1,14 +1,15 @@
 const Anh_Avatar_SRC = 'https://anhntqus.github.io/MyCV/ntqanh.jpg'
 
 const socialLinks = [
-    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/anh-ntq/', style: 'btn-primary' },
-    { label: 'GitHub', href: 'https://github.com/anhntqus', style: 'btn-secondary' },
-    { label: 'Meritpages', href: 'https://meritpages.com/anhntq', style: 'btn-success' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/anh-ntq/', style: 'btn-primary', icon: 'bi-linkedin' },
+    { label: 'GitHub', href: 'https://github.com/anhntqus', style: 'btn-secondary', icon: 'bi-github' },
+    { label: 'Meritpages', href: 'https://meritpages.com/anhntq', style: 'btn-success', icon: 'bi-mortarboard-fill' },
 ]
 
 const experiences = [
     {
         company: 'Amazon',
+        companyIconSrc: '/amazon.png',
         title: 'Associate in Transportation Operations Management',
         location: 'Carlisle, PA, U.S.',
         years: '2022 - Present',
@@ -20,6 +21,7 @@ const experiences = [
     },
     {
         company: 'Mankichi Software',
+        companyIconSrc: '/mankichi.jpg',
         title: 'Software Engineer',
         location: 'Ho Chi Minh City, Vietnam',
         years: '2010 - 2017',
@@ -32,6 +34,7 @@ const experiences = [
     },
     {
         company: 'HQSoft',
+        companyIconSrc: '/hqsoft.png',
         title: 'Software Engineer',
         location: 'Ho Chi Minh City, Vietnam',
         years: '2007 - 2010',
@@ -76,6 +79,7 @@ function Experience() {
                                         rel="noreferrer"
                                         className={`btn btn-sm ${link.style}`}
                                     >
+                                        <i className={`bi ${link.icon} me-2`} aria-hidden="true" />
                                         {link.label}
                                     </a>
                                 ))}
@@ -104,7 +108,16 @@ function Experience() {
                                     <article className="cv-card border-0 shadow-sm h-100 p-4 p-md-5">
                                         <div className="d-flex flex-column flex-md-row justify-content-between gap-3 mb-3">
                                             <div>
-                                                <h3 className="h5 mb-1">{experience.company}</h3>
+                                                <h3 className="h5 mb-1 d-flex align-items-center gap-2">
+                                                    <img
+                                                        src={experience.companyIconSrc}
+                                                        width="22"
+                                                        height="22"
+                                                        alt={experience.company}
+                                                        style={{ objectFit: 'contain' }}
+                                                    />
+                                                    <span>{experience.company}</span>
+                                                </h3>
                                                 <p className="mb-1 text-white-75 fw-semibold">{experience.title}</p>
                                                 <p className="mb-0 text-white-75 small">{experience.location}</p>
                                             </div>

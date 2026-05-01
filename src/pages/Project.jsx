@@ -1,9 +1,9 @@
 const Anh_Avatar_SRC = 'https://anhntqus.github.io/MyCV/ntqanh.jpg'
 
 const socialLinks = [
-    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/anh-ntq/', style: 'btn-primary' },
-    { label: 'GitHub', href: 'https://github.com/anhntqus', style: 'btn-secondary' },
-    { label: 'Meritpages', href: 'https://meritpages.com/anhntq', style: 'btn-success' },
+    { label: 'LinkedIn', href: 'https://www.linkedin.com/in/anh-ntq/', style: 'btn-primary', icon: 'bi-linkedin' },
+    { label: 'GitHub', href: 'https://github.com/anhntqus', style: 'btn-secondary', icon: 'bi-github' },
+    { label: 'Meritpages', href: 'https://meritpages.com/anhntq', style: 'btn-success', icon: 'bi-mortarboard-fill' },
 ]
 
 const projects = [
@@ -145,6 +145,7 @@ function Project() {
                                         rel="noreferrer"
                                         className={`btn btn-sm ${link.style}`}
                                     >
+                                        <i className={`bi ${link.icon} me-2`} aria-hidden="true" />
                                         {link.label}
                                     </a>
                                 ))}
@@ -182,6 +183,7 @@ function Project() {
                                                     rel="noreferrer"
                                                     className="btn btn-sm btn-secondary align-self-start"
                                                 >
+                                                    <i className="bi bi-box-arrow-up-right me-2" aria-hidden="true" />
                                                     View Demo
                                                 </a>
                                             ) : null}
