@@ -33,7 +33,6 @@
   letter-spacing: -0.05em;
   margin-bottom: 1.75rem;
   padding-bottom: 0.5rem;
-  // border-bottom: 3px solid var(--bs-primary);
   display: inline-block;
 }
 
@@ -48,15 +47,6 @@
   transform: translateY(variables.$card-hover-lift);
   box-shadow: 0 0.75rem 2rem rgba(15, 23, 42, 0.12) !important;
 }
-
-// .cv-timeline-dot {
-//   width: 0.65rem;
-//   height: 0.65rem;
-//   border-radius: 50%;
-//   background: var(--bs-primary);
-//   margin-top: 0.45rem;
-//   flex-shrink: 0;
-// }
 
 %btn {
   background: #444;

@@ -1,4 +1,6 @@
+//import './styles/style.css'
 import './scss/style.scss'
+
 import { NavLink, Route, Routes } from 'react-router-dom'
 import Contact from './pages/Contact.jsx'
 import Experience from './pages/Experience.jsx'
@@ -8,8 +10,11 @@ const Anh_Avatar_SRC = 'https://anhntqus.github.io/MyCV/ntqanh.jpg'
 
 const skills = {
   'Languages & Frameworks': ['C#.NET', 'Java', 'Python', 'ReactJS', 'JavaScript', 'Material UI'],
+
   'Back end & APIs': ['ASP.NET Core Web API', 'ASP.NET API', '.NET 8'],
+
   'Data': ['SQL Server', 'SQLite', 'Oracle'],
+
   'Tools & platforms': [
     'Visual Studio',
     'VS Code',
